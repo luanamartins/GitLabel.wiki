@@ -1,0 +1,10 @@
+* Relacionar label à lista vazia;
+* Relacionar label à lista unitária com branch inexistente;
+* Relacionar label à lista unitária com branch existente;
+* Relacionar label à lista com duas tuplas, uma com branch existente e outra, inexistente;
+* Relacionar label à lista com duas tuplas, ambas com branches existentes;
+* Relacionar label à lista com várias tuplas, com branches existentes;
+* Checkout de label inexistente;
+* Checkout de label existente, onde a lista de projetos e branches é unitária e a branch não existe mais no repositório remoto;
+* Checkout de label existente, onde a lista de projetos e branches é unitária e a branch existe no repositório remoto, sem modificações em arquivos;
+* Checkout de label existente, onde a lista de projetos e branches é unitária e a branch existe no repositório remoto, mas existe modificações em arquivos. Logo, o checkout não é realizado e um erro é lançado;
